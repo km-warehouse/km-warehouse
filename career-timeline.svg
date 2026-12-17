@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="590" viewBox="0 0 760 590" role="img" aria-labelledby="title desc">
+  <title id="title">Career timeline</title>
+  <desc id="desc">2017-2020 Chungnam Foreign Language High School; 2020-2024 Hanyang University; 2024 FedEx Korea; 2026 JESSI NEW YORK; 2027 K-SURE.</desc>
+  <style>
+    text { font-family: Pretendard, "Apple SD Gothic Neo", "Noto Sans KR", Arial, sans-serif; }
+    .year { fill: #d4a900; font-size: 19px; font-weight: 800; }
+    .item { fill: #3d3d3d; font-size: 28px; font-weight: 700; }
+  </style>
+  <line x1="160" y1="74" x2="160" y2="494" stroke="#d9d7ce" stroke-width="2" />
+  <g>
+    <text class="year" x="132" y="81" text-anchor="end">2017-2020</text>
+    <circle cx="160" cy="74" r="7" fill="#d4a900" />
+    <text class="item" x="190" y="83">Chungnam Foreign Language High School</text>
+  </g>
+  <g>
+    <text class="year" x="132" y="186" text-anchor="end">2020-2024</text>
+    <circle cx="160" cy="179" r="7" fill="#d4a900" />
+    <text class="item" x="190" y="188">Hanyang University</text>
+  </g>
+  <g>
+    <text class="year" x="132" y="291" text-anchor="end">2024</text>
+    <circle cx="160" cy="284" r="7" fill="#d4a900" />
+    <text class="item" x="190" y="293">FedEx Korea</text>
+  </g>
+  <g>
+    <text class="year" x="132" y="396" text-anchor="end">2026</text>
+    <circle cx="160" cy="389" r="7" fill="#d4a900" />
+    <text class="item" x="190" y="398">JESSI NEW YORK</text>
+  </g>
+  <g>
+    <text class="year" x="132" y="501" text-anchor="end">2027</text>
+    <circle cx="160" cy="494" r="7" fill="#d4a900" />
+    <text class="item" x="190" y="503">K-SURE</text>
+  </g>
+</svg>
