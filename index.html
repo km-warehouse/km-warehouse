@@ -116,6 +116,24 @@
         font-size: 18px;
       }
     }
+    @font-face {
+  font-family: "NanumSquare";
+  src: url("./fonts/NanumSquareB.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+  /* 기존 속성은 그대로 두고 font-family만 교체 */
+  font-family: "NanumSquare", "나눔스퀘어", sans-serif;
+}
+
+.timeline-year,
+.timeline-content {
+  font-size: 10pt;
+  font-weight: 700;
+}
   </style>
 </head>
 <body>
