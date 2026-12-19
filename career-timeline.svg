@@ -2,7 +2,7 @@
   <title id="title">Career timeline</title>
   <desc id="desc">2017-2020 Chungnam Foreign Language High School; 2020-2024 Hanyang University; 2024 FedEx Korea; 2026 JESSI NEW YORK; 2027 K-SURE.</desc>
   <style>
-    text { font-family: "NanumSquare", "Noto Sans KR", Arial, sans-serif; font-size: 12pt; font-weight: 700; }
+    text { font-family: "NanumSquare", "Noto Sans KR", Arial, sans-serif; font-size: 11pt; font-weight: 700; }
     .year { fill: #d4a900; }
     .item { fill: #3d3d3d; }
   </style>
